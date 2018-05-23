@@ -199,6 +199,8 @@ From **Highest** to **Lowest** precedence:
 
 Examples of expressions in the interactive shell:
 
+
+
 ```python
 >>> 2 + 3 * 6
 20
